@@ -1,4 +1,3 @@
-# Wrote README.md
 <div align="center">
   <img src="https://www.torproject.org/static/images/home/svg/surveillance.svg" width="120" alt="TorSearch">
   # TorSearch
